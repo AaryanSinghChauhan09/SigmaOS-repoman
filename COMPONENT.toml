@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-repoman"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SigmaOS unified deb822 APT/PPA and Flatpak repository source manager"
+upstream = []
+
+[contract]
+provides = ["repoman","deb822-sources" "flatpak-remotes"]
+depends_on = ["SigmaOS-apt-cache","SigmaOS-mintinstall"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
