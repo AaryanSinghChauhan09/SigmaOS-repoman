@@ -74,8 +74,8 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS unified deb822 APT/PPA and Flatpak repository source manager (SigmaOS-re
- SigmaOS unified deb822 APT/PPA and Flatpak repository source manager (SigmaOS-re
+Description: deb822 APT/PPA and Flatpak repository source manager
+ SigmaOS unified deb822 APT/PPA and Flatpak repository source manager
 CTL
 
 mkdir -p "$OUT"
