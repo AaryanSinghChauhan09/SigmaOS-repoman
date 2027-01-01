@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-repoman
 - **Description:** SigmaOS unified deb822 APT/PPA and Flatpak repository source manager
-- **Implementation:** Rust — 3 source file(s), ~408 LOC
+- **Implementation:** Rust — 3 source file(s), ~408 LOC + 2 shell script(s), ~181 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: scaffold SigmaOS-repoman component (2026-12-25)
-- **Working tree:** 12 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-repoman.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** repoman, deb822-sources, flatpak-remotes
 - **Depends on:** SigmaOS-apt-cache, SigmaOS-mintinstall
 
