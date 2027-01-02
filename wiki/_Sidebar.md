@@ -1,6 +1,7 @@
 ## SigmaOS-repoman
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-repoman — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-repoman — Regression Matrix
 - [REPOMAN_Wiki](REPOMAN_Wiki.md) — SigmaOS-repoman Component Wiki
 - [SIGMAOS-REPOMAN_Wiki](SIGMAOS-REPOMAN_Wiki.md) — SigmaOS-SigmaOS-repoman Component Wiki
