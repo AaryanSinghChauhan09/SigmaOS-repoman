@@ -1,6 +1,6 @@
 ## SigmaOS-repoman
 
-- [Home](Home.md) — SigmaOS-repoman Wiki
+- [Home](Home.md)
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-repoman — Regression Matrix
 - [REPOMAN_Wiki](REPOMAN_Wiki.md) — SigmaOS-repoman Component Wiki
 - [SIGMAOS-REPOMAN_Wiki](SIGMAOS-REPOMAN_Wiki.md) — SigmaOS-SigmaOS-repoman Component Wiki
